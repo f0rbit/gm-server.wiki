@@ -21,15 +21,15 @@ Firstly, start a new gradle project and then edit the build.gradle to include
 // build.gradle
 
 repositories {
-    ...
+    ..
     maven { url 'https://jitpack.io' }
-    ...
+    ..
 }
 
 dependencies {
-    ...
+    ..
     implementation 'dev.forbit:gm-server:1.1'
-    ...
+    ..
 }
 ```
 This will import the `gm-server` library for use within your application. You may need to `shade` the library inside your application if you want to run it on another system.
@@ -39,13 +39,13 @@ This project does also use `lombok`, however the version shouldn't matter for th
 // build.gradle
 
 dependencies {
-    ...
+    ..
     compileOnly 'org.projectlombok:lombok:1.18.24'
     annotationProcessor 'org.projectlombok:lombok:1.18.24'
 
     testCompileOnly 'org.projectlombok:lombok:1.18.24'
     testAnnotationProcessor 'org.projectlombok:lombok:1.18.24'
-    ...
+    ..
 }
 ```
 
