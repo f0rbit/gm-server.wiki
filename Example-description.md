@@ -88,7 +88,7 @@ This main function does several different things. Firstly, it creates a log file
 Then we create a `ServerProperties` instance with the address we want to host on and two ports, one for `TCP` and the other for `UDP`. These port numbers were chosen at random and can be anything you want.
 Finally, `server.init()` is called and this starts the server threads and begins the connection servers.
 ### Server Packets
-The server implements two custom packets, [`DisconnectPacket`](../blob/master/examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/DisconnectPacket) and [`LocationPacket`](../blob/master/examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/LocationPacket)
+The server implements two custom packets, [`DisconnectPacket`](../examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/DisconnectPacket) and [`LocationPacket`](../examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/LocationPacket)
 
 #### `Location Packet`
 The `LocationPacket` is sent by the client whenever they move their character. As it is a frequently sent packet, and the information isn't necessary, it is sent via UDP. Essentially, whenever a `LocationPacket` is received, the server updates this location, and then broadcasts this clients updated location to all other connected clients.
@@ -224,7 +224,7 @@ This is it for the Server.
 The client is using GameMaker Studio 2, version `2022.1`. I hope that the version doesn't matter and that none of the code changes in time, but you never know for sure.
 
 ### Client Initialisation
-The start of the program begins in `Room1`, inside the `Creation Code` there is a call to the function `init()`. This function is located inside the file [init](../blob/master/examples/basic-raw-server/client/scripts/init). Let's take a look at the file.
+The start of the program begins in `Room1`, inside the `Creation Code` there is a call to the function `init()`. This function is located inside the file [init](../examples/basic-raw-server/client/scripts/init). Let's take a look at the file.
 ```gml
 // init.gml
 
