@@ -224,7 +224,7 @@ This is it for the Server.
 The client is using GameMaker Studio 2, version `2022.1`. I hope that the version doesn't matter and that none of the code changes in time, but you never know for sure.
 
 ### Client Initialisation
-The start of the program begins in `Room1`, inside the `Creation Code` there is a call to the function `init()`. This function is located inside the file [init](../examples/basic-raw-server/client/scripts/init). Let's take a look at the file.
+The start of the program begins in `Room1`, inside the `Creation Code` there is a call to the function `init()`. This function is located inside the file [init](../blob/main/examples/basic-raw-server/client/scripts/init/init.gml). Let's take a look at the file.
 ```gml
 // init.gml
 
