@@ -88,7 +88,7 @@ This main function does several different things. Firstly, it creates a log file
 Then we create a `ServerProperties` instance with the address we want to host on and two ports, one for `TCP` and the other for `UDP`. These port numbers were chosen at random and can be anything you want.
 Finally, `server.init()` is called and this starts the server threads and begins the connection servers.
 ### Server Packets
-The server implements two custom packets, [`DisconnectPacket`](../examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/DisconnectPacket) and [`LocationPacket`](../examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/LocationPacket)
+The server implements two custom packets, [`DisconnectPacket`](../blob/main/examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/DisconnectPacket.java) and [`LocationPacket`](../blob/main/examples/basic-raw-server/server/src/main/java/dev/forbit/networking/packets/LocationPacket.java)
 
 #### `Location Packet`
 The `LocationPacket` is sent by the client whenever they move their character. As it is a frequently sent packet, and the information isn't necessary, it is sent via UDP. Essentially, whenever a `LocationPacket` is received, the server updates this location, and then broadcasts this clients updated location to all other connected clients.
